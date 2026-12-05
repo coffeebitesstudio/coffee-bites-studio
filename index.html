@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#110920">
+  <meta name="description" content="Meet Spensy from Coffee Bites Studio. Track expenses, income, savings, loans, and repayments, and see where your money goes.">
+  <title>Spensy by Coffee Bites Studio</title>
+  <link rel="icon" href="assets/studio-icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">
+        <img src="assets/studio-icon.png" width="40" height="40" alt="">
+        <span>Coffee Bites <span>Studio</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" hidden>
+        <span class="menu-icon" aria-hidden="true"></span>
+        Menu
+      </button>
+      <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Spensy Features</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+      <a class="button button-small" href="https://play.google.com/store/apps/details?id=com.spensy.app" target="_blank" rel="noopener">Get Spensy</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="app-identity">
+            <img src="assets/spensy-icon.png" width="40" height="40" alt="">
+            <span>Spensy</span>
+          </div>
+          <h1 id="hero-title">See where your <em>money goes.</em></h1>
+          <p>Track expenses, income, savings, and loans in one place. See what you spent and what’s still owed.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.spensy.app" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3.5v17a1 1 0 0 0 1.51.86L20 12.86a1 1 0 0 0 0-1.72L5.51 2.64A1 1 0 0 0 4 3.5Z"/></svg>
+              Get it on Google Play
+            </a>
+            <a class="button button-secondary" href="#features">Explore features</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-orbit"></div>
+          <div class="hero-phone hero-phone-transactions">
+            <img src="assets/transactions-screen.webp" width="1080" height="2400" alt="" fetchpriority="high">
+          </div>
+          <div class="hero-phone hero-phone-insights">
+            <img src="assets/insights-screen.webp" width="1080" height="2400" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="section-label">Spensy Features</p>
+          <h2 id="features-title">Make sense of your everyday money.</h2>
+        </header>
+        <article class="privacy-feature">
+          <span class="feature-icon lavender"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-3.5 7-10V5l-7-3-7 3v7c0 6.5 7 10 7 10Zm-3-10 2 2 4-4"/></svg></span>
+          <div>
+            <h3>Your data stays on your device.</h3>
+            <p>Track your money offline. Spensy doesn’t collect or share your personal or financial data. If you export a file, you choose where it goes.</p>
+          </div>
+          <a class="button button-secondary" href="privacy-policy.html" target="_blank" rel="noopener">Read the privacy policy</a>
+        </article>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon lavender"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a3 3 0 0 1 2.4-3L17 2v5m4 5h-5a2 2 0 1 0 0 4h5"/></svg></span>
+            <h3>Track your money</h3>
+            <p>See expenses, income, and savings together, and review activity across your accounts.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon mint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 8 9-5 9 5H3Zm2 4v5m7-5v5m7-5v5M3 21h18"/></svg></span>
+            <h3>Import supported bank alerts</h3>
+            <p>Turn supported debit and credit SMS alerts into transactions you can review in Activity.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3a9 9 0 1 0 10 10H11V3Zm4 0v6h6a7 7 0 0 0-6-6Z"/></svg></span>
+            <h3>Understand your spending</h3>
+            <p>See where most of your money goes with category breakdowns and daily spending trends.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-3-2-4 2-4-2-3 2V4a1 1 0 0 1 1-1Zm3 6h6m-6 4h6"/></svg></span>
+            <h3>Log an expense in moments</h3>
+            <p>Record the amount, category, and time. Add a note when you want to remember the details.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon lavender"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h17m-5-5 5 5-5 5m6 3H4m5-5-5 5 5 5"/></svg></span>
+            <h3>Keep track of loans and repayments</h3>
+            <p>Record what you lent or borrowed, see who owes what, and log repayments as they happen.</p>
+            <a class="feature-link" href="#loan-gallery">See how it works</a>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3H5v18h14v-5M12 4v11m-4-4 4 4 4-4"/></svg></span>
+            <h3>Export to PDF or CSV</h3>
+            <p>Save your records as a PDF for easy reading or as a CSV for use in a spreadsheet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="section-label">Gallery</p>
+          <h2 id="gallery-title">A closer look at Spensy.</h2>
+        </header>
+        <ul class="gallery-grid gallery-grid-app" aria-label="Spensy app screenshots">
+          <li><a class="gallery-item" href="assets/track-your-money.webp">
+            <img src="assets/track-your-money.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="The Activity screen with a monthly summary and a list of transactions.">
+            <span>Track your money</span>
+          </a></li>
+          <li><a class="gallery-item" href="assets/automatic-bank-sms-import.webp">
+            <img src="assets/automatic-bank-sms-import.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="Settings for importing supported debit and credit bank alerts.">
+            <span>Bank SMS import</span>
+          </a></li>
+          <li><a class="gallery-item" href="assets/spending-insights.webp">
+            <img src="assets/spending-insights.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="A spending breakdown by category and a daily spending chart.">
+            <span>Spending insights</span>
+          </a></li>
+          <li><a class="gallery-item" href="assets/log-an-expense.webp">
+            <img src="assets/log-an-expense.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="The new expense screen with fields for the amount, category, and payment method.">
+            <span>Log an expense</span>
+          </a></li>
+          <li><a class="gallery-item" href="assets/export-options.webp">
+            <img src="assets/export-options.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="Spensy: Take your records with you. The export dialog shows options for a PDF report or an Excel spreadsheet.">
+            <span>Export options</span>
+          </a></li>
+          <li><a class="gallery-item" href="assets/hidden-balances.webp">
+            <img src="assets/hidden-balances.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="Spensy: Keep your balances private. The Activity screen shows balances and transaction amounts hidden.">
+            <span>Hide balances</span>
+          </a></li>
+        </ul>
+
+        <div class="gallery-stories" id="loan-gallery">
+          <h3>Spensy in everyday life</h3>
+          <ul class="gallery-grid gallery-grid-stories" aria-label="Spensy walkthroughs">
+            <li><a class="gallery-item" href="assets/money-lent.webp">
+              <img src="assets/money-lent.webp" width="1080" height="1424" loading="lazy" decoding="async" alt="A walkthrough showing how to record money lent and see who still owes you.">
+              <span>Money you lent</span>
+            </a></li>
+            <li><a class="gallery-item" href="assets/money-borrowed.webp">
+              <img src="assets/money-borrowed.webp" width="1080" height="1424" loading="lazy" decoding="async" alt="A walkthrough showing how to record borrowed money and see who you owe.">
+              <span>Money you borrowed</span>
+            </a></li>
+            <li><a class="gallery-item" href="assets/loan-repayments.webp">
+              <img src="assets/loan-repayments.webp" width="1080" height="1424" loading="lazy" decoding="async" alt="The Loans screen with options for lending, borrowing, and settling up.">
+              <span>Loans and repayments</span>
+            </a></li>
+            <li><a class="gallery-item" href="assets/salary-overview.webp">
+              <img src="assets/salary-overview.webp" width="941" height="1672" loading="lazy" decoding="async" alt="A monthly overview showing spending and savings alongside a spending breakdown.">
+              <span>Where did my salary go?</span>
+            </a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div>
+          <p class="section-label">About Coffee Bites Studio</p>
+          <h2 id="about-title">Small studio. Big flavor.</h2>
+          <p>Spensy started with a familiar question: “Where did my salary go?” We built it so you can see what came in, what went out, and what you set aside whenever you want to check in on your money.</p>
+        </div>
+        <img src="assets/studio-banner.webp" width="1500" height="844" loading="lazy" decoding="async" alt="Coffee Bites Studio banner with the CB logo.">
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <p class="section-label">Contact Us</p>
+            <h2 id="contact-title">Get in touch.</h2>
+            <p>Send us your questions, feedback, or studio inquiries.</p>
+          </div>
+          <dl class="contact-links">
+            <div>
+              <dt>Spensy support</dt>
+              <dd><a href="mailto:spensy.support@gmail.com">spensy.support@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Developer</dt>
+              <dd><a href="mailto:mycoffeebites@gmail.com">mycoffeebites@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Instagram</dt>
+              <dd><a href="https://www.instagram.com/coffeebitesstudio/" target="_blank" rel="noopener">@coffeebitesstudio</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home">
+        <img src="assets/studio-icon.png" width="40" height="40" alt="">
+        <span>Coffee Bites <span>Studio</span></span>
+      </a>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a class="footer-link" href="privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a>
+        <a class="footer-link" href="https://play.google.com/store/apps/details?id=com.spensy.app" target="_blank" rel="noopener">Spensy on Google Play</a>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog class="viewer" aria-labelledby="viewer-caption">
+    <header class="viewer-header">
+      <p id="viewer-caption"></p>
+      <form method="dialog">
+        <button class="viewer-close" autofocus type="submit">Close</button>
+      </form>
+    </header>
+    <img class="viewer-image" alt="">
+    <div class="viewer-controls">
+      <button class="viewer-previous" type="button">Previous</button>
+      <span class="viewer-count" aria-live="polite"></span>
+      <button class="viewer-next" type="button">Next</button>
+    </div>
+  </dialog>
+</body>
+</html>
